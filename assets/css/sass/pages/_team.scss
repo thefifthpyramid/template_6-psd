@@ -1,0 +1,48 @@
+.team-page{
+    margin-top: 40px;
+}
+// Start section About The Team
+.team{
+    p{
+        margin-top: 11px;
+        color: $blackColor;
+        font-size: 18px;
+        line-height: 22px;
+        font-weight: 400;
+    }
+    .content{
+        .avatar{
+            img{
+                border-radius: 50%;
+                width: 200px;
+                margin: 27px auto;
+            }
+        }
+        p{
+            margin-top: 0;
+            color: $blackColor;
+            font-size: 16px;
+            font-weight: 400;
+            padding: 0 17%;
+            line-height: 22px;
+            margin-bottom: 10px;
+        }
+        h3{
+            color: $grayColor;
+            font-size: 21px;
+            margin-bottom: 6px;
+        }
+        li{
+            display: inline-block;
+            margin: 0px 7px;
+            font-size: 22px;
+            border-radius: 50%;
+            width: 33px;
+            svg{
+                padding: 1px;
+            }
+        }
+    }
+    
+}
+// End section About The Team

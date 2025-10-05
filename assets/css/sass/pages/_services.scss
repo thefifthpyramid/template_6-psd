@@ -1,0 +1,42 @@
+.services-page{
+    margin-top: 50px;
+}// Start Section Business Growth Services
+.growth_services{
+    .head{
+        h2{
+            font-size: 39px;
+            color: $grayColor;
+        }
+        p{
+            margin-top: 11px;
+            color: $blackColor;
+            font-size: 18px;
+            line-height: 22px;
+            font-weight: 400;
+        }
+    }
+    .card{
+        padding: 28px 10px;
+        margin-top: 30px;
+        border-radius: 5px;
+        min-height: 393px;
+        img{
+            width:100px;
+            height:100px;
+            margin:20px auto
+        }
+        .card-body{
+            p{
+                color: #848484bf;
+                line-height: 21px;
+                margin-top: 20px;
+                font-size: 17px;
+            }
+            h4{
+                font-size: 22px;
+                color: $grayColor;
+            }
+        }
+    }
+}
+// End Section Business Growth Services

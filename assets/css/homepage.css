@@ -9,8 +9,8 @@
     **********************************************
 */
 .bg-light {
-  background-color: #fff0 !important;
-  box-shadow: 0 -7px 24px #c2bfbf00;
+  background-color: rgba(255, 255, 255, 0) !important;
+  box-shadow: 0 -7px 24px rgba(194, 191, 191, 0);
 }
 .bg-light .navbar-nav .active > .nav-link, .bg-light .navbar-nav .nav-link.active, .bg-light .navbar-nav .nav-link.show, .bg-light .navbar-nav .show > .nav-link {
   color: #00bfd8;
@@ -47,7 +47,7 @@
 .show_nav .navbar-nav .nav-link {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
   font-weight: 600;
   -webkit-transition: all 0.3s ease-in-out;
   -moz-transition: all 0.3s ease-in-out;
@@ -59,6 +59,47 @@
 .show_nav .navbar-brand img {
   width: 83px;
   height: 30px;
+}
+
+.team-page {
+  margin-top: 40px;
+}
+
+.team p {
+  margin-top: 11px;
+  color: rgba(70, 70, 70, 0.7490196078);
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 400;
+}
+.team .content .avatar img {
+  border-radius: 50%;
+  width: 200px;
+  margin: 27px auto;
+}
+.team .content p {
+  margin-top: 0;
+  color: rgba(70, 70, 70, 0.7490196078);
+  font-size: 16px;
+  font-weight: 400;
+  padding: 0 17%;
+  line-height: 22px;
+  margin-bottom: 10px;
+}
+.team .content h3 {
+  color: #393939;
+  font-size: 21px;
+  margin-bottom: 6px;
+}
+.team .content li {
+  display: inline-block;
+  margin: 0px 7px;
+  font-size: 22px;
+  border-radius: 50%;
+  width: 33px;
+}
+.team .content li svg {
+  padding: 1px;
 }
 
 .SlideShow {
@@ -83,7 +124,7 @@
 }
 .SlideShow .content-about p {
   margin-top: 31px;
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
   font-size: 20px;
   font-weight: 400;
 }
@@ -98,39 +139,6 @@
 }
 .trusted_by img {
   margin: 20px 10px;
-}
-
-.growth_services .head h2 {
-  font-size: 39px;
-  color: #393939;
-}
-.growth_services .head p {
-  margin-top: 11px;
-  color: #464646bf;
-  font-size: 18px;
-  line-height: 22px;
-  font-weight: 400;
-}
-.growth_services .card {
-  padding: 28px 10px;
-  margin-top: 30px;
-  border-radius: 5px;
-  min-height: 393px;
-}
-.growth_services .card img {
-  width: 100px;
-  height: 100px;
-  margin: 20px auto;
-}
-.growth_services .card .card-body p {
-  color: #848484bf;
-  line-height: 21px;
-  margin-top: 20px;
-  font-size: 17px;
-}
-.growth_services .card .card-body h4 {
-  font-size: 22px;
-  color: #393939;
 }
 
 .About_us .content-about {
@@ -159,7 +167,7 @@
 }
 .challenge .content-about ul li {
   font-size: 15px;
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
   line-height: 29px;
 }
 
@@ -172,7 +180,7 @@
 }
 .pricing_options .head p {
   margin-top: 10px;
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
   font-size: 18px;
   font-weight: 400;
 }
@@ -203,7 +211,7 @@
 }
 .pricing_options .features li {
   font-size: 15px;
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
   line-height: 32px;
 }
 .pricing_options .main-btn {
@@ -229,7 +237,7 @@
   line-height: 38px;
 }
 .following_form .content li {
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
   font-size: 18px;
   line-height: 34px;
 }
@@ -271,7 +279,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: #111111ab;
+  background-color: rgba(17, 17, 17, 0.6705882353);
   z-index: 1044;
   display: none;
 }
@@ -307,7 +315,7 @@
 }
 .testimonials .carousel-item .carousel-caption p {
   margin-top: 0;
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
   font-size: 16px;
   font-weight: 400;
   padding: 0 17%;
@@ -325,43 +333,6 @@
   color: #00bfd8;
 }
 
-.team p {
-  margin-top: 11px;
-  color: #464646bf;
-  font-size: 18px;
-  line-height: 22px;
-  font-weight: 400;
-}
-.team .content .avatar img {
-  border-radius: 50%;
-  width: 200px;
-  margin: 27px auto;
-}
-.team .content p {
-  margin-top: 0;
-  color: #464646bf;
-  font-size: 16px;
-  font-weight: 400;
-  padding: 0 17%;
-  line-height: 22px;
-  margin-bottom: 10px;
-}
-.team .content h3 {
-  color: #393939;
-  font-size: 21px;
-  margin-bottom: 6px;
-}
-.team .content li {
-  display: inline-block;
-  margin: 0px 7px;
-  font-size: 22px;
-  border-radius: 50%;
-  width: 33px;
-}
-.team .content li svg {
-  padding: 1px;
-}
-
 .Contact_Information {
   background-color: #f7fdfd;
   padding: 80px 0;
@@ -373,7 +344,7 @@
 .Contact_Information p {
   margin-top: 11px;
   margin-bottom: 50px;
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
   font-size: 18px;
   line-height: 33px;
   font-weight: 400;
@@ -389,6 +360,43 @@
 .Contact_Information form .main-btn {
   width: 100%;
   text-transform: uppercase;
+}
+
+.services-page {
+  margin-top: 50px;
+}
+
+.growth_services .head h2 {
+  font-size: 39px;
+  color: #393939;
+}
+.growth_services .head p {
+  margin-top: 11px;
+  color: rgba(70, 70, 70, 0.7490196078);
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 400;
+}
+.growth_services .card {
+  padding: 28px 10px;
+  margin-top: 30px;
+  border-radius: 5px;
+  min-height: 393px;
+}
+.growth_services .card img {
+  width: 100px;
+  height: 100px;
+  margin: 20px auto;
+}
+.growth_services .card .card-body p {
+  color: rgba(132, 132, 132, 0.7490196078);
+  line-height: 21px;
+  margin-top: 20px;
+  font-size: 17px;
+}
+.growth_services .card .card-body h4 {
+  font-size: 22px;
+  color: #393939;
 }
 
 .main-btn {
@@ -458,7 +466,7 @@ form .form-check {
 
 input::placeholder,
 textarea::placeholder {
-  color: #b1b0b0ba !important;
+  color: rgba(177, 176, 176, 0.7294117647) !important;
   outline: none;
 }
 
@@ -480,7 +488,7 @@ textarea::placeholder {
 
 .border-bottom {
   padding-bottom: 21px;
-  border-bottom: 1px solid #00505b59 !important;
+  border-bottom: 1px solid rgba(0, 80, 91, 0.3490196078) !important;
   margin-bottom: 20px;
 }
 
@@ -515,9 +523,10 @@ h2 {
 
 .footer {
   padding-top: 80px;
+  border-top: 1px solid #eee;
 }
 .footer .Important_Links li {
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
 }
 .footer .Important_Links li svg {
   color: #00bfd8;
@@ -532,7 +541,7 @@ h2 {
 }
 .footer p {
   margin-top: 0;
-  color: #464646bf;
+  color: rgba(70, 70, 70, 0.7490196078);
   font-size: 16px;
   font-weight: 400;
   line-height: 22px;
@@ -550,6 +559,10 @@ h2 {
   margin-top: 30px;
   padding-top: 30px;
   padding-bottom: 19px;
+  background-color: #00bfd8;
+}
+.footer .copyright p {
+  color: white;
 }
 
 /*# sourceMappingURL=homepage.css.map */

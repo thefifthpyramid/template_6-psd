@@ -1,6 +1,7 @@
 // Start Footer
 .footer{
     padding-top:80px;
+    border-top: 1px solid #eee;
     .Important_Links{
         li{
             color: #464646bf;
@@ -39,6 +40,10 @@
         margin-top:30px;
         padding-top:30px ;
         padding-bottom: 19px;
+        background-color: #00bfd8;
+        p{
+            color: white;
+        }
     }
 }
 // End Footer
